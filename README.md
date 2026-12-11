@@ -1,5 +1,7 @@
 # Adaptive AI Trading Desk
 
+This is an initial version. A new enhanced version adaptive-ai-trading-desk-v2 will be created.
+
 **Research. Adapt. Execute. Govern.**
 
 ### [View competition presentation — Google Drive](https://drive.google.com/file/d/1XyIJIrwgYNZsOmPu4V_X9T7Yfak1T6_u/view?usp=sharing)
